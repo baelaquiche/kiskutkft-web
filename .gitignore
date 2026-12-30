@@ -1,0 +1,5 @@
+# Internal planning, content and source documents
+*.md
+content-*.json
+source-pages/
+docs/internal/
