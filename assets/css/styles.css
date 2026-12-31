@@ -7,3 +7,6 @@
 
 /* Gallery quality: prefer 600x500 source images and preserve proportions */
 .gallery-grid img{object-fit:contain;background:#f7f8f4}.lightbox img{image-rendering:auto}
+
+/* Mobile navigation fallback: opening on toggle focus works even if JS is delayed. */
+@media(max-width:767px){.header-inner:has(.nav-toggle:focus) .nav{display:block!important}}
