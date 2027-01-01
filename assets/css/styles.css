@@ -8,10 +8,8 @@
 /* Gallery quality: prefer 600x500 source images and preserve proportions */
 .gallery-grid img{object-fit:contain;background:#f7f8f4}.lightbox img{image-rendering:auto}
 
-/* Mobile navigation fallback: opening on toggle focus works even if JS is delayed. */
-@media(max-width:767px){.header-inner:has(.nav-toggle:focus) .nav{display:block!important}}
-/* Reliable mobile menu fallback: the navigation is open by the explicit expanded state or toggle focus. */
-@media(max-width:767px){.nav-toggle[aria-expanded="true"]+.nav,.header-inner:has(.nav-toggle:focus) .nav{display:block!important}.nav-toggle[aria-expanded="true"]{box-shadow:0 0 0 2px var(--lime)}}
+/* Menu visibility follows aria-expanded so a second click closes it while the button keeps focus. */
+@media(max-width:767px){.nav-toggle[aria-expanded="true"]+.nav{display:block!important}.nav-toggle[aria-expanded="true"]{box-shadow:0 0 0 2px var(--lime)}}
 
 /* Language switch in the mobile hamburger menu: a reliable, unobstructed,
    full-width touch target on every page and language version (hu/en). */
