@@ -28,7 +28,7 @@ if(galleryImages.length){
 
   function showImage(index){
     activeIndex=(index+galleryImages.length)%galleryImages.length;
-    dialogImage.src=galleryImages[activeIndex].src;
+    dialogImage.src=galleryImages[activeIndex].currentSrc||galleryImages[activeIndex].src;
     dialogImage.alt=galleryImages[activeIndex].alt;
   }
 
